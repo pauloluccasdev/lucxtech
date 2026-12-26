@@ -20,11 +20,12 @@ export default function Footer() {
             <a href="/#projetos">Projetos</a>
             <a href="/#sobre">Sobre</a>
             <a href="/contato">Contato</a>
+            <a href="/politica-de-privacidade">Privacidade</a>
           </nav>
         </div>
         <div className="footer-new-bottom">
           <span>© 2026 Lucx Tech</span>
-          <a href="mailto:contato.pauloraimundo@gmail.com">contato.pauloraimundo@gmail.com</a>
+          <a href="mailto:contato@lucxtech.com">contato@lucxtech.com</a>
         </div>
       </Container>
     </footer>
